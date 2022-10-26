@@ -6,8 +6,6 @@ python -m site
 # show all installed packages
 pip list
 
-# pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org ipykernel_launcher
-
 # display python version being used
 python -V
 
