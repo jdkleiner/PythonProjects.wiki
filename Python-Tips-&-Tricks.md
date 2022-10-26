@@ -1,7 +1,7 @@
 python installs: 
 ```python
 
-# display all python installs on unix
+# display all python installs on ubuntu
 ls -ls /usr/bin/python*
 
 # display python version being used
