@@ -1,11 +1,15 @@
-``` python
+python installs: 
+```python
 
 # display all python installs on unix
 ls -ls /usr/bin/python*
 
 # display python version being used
 python -V
+```
 
+package installs: 
+```python 
 # see location(s) of installed packages 
 python -m site
 
@@ -14,6 +18,4 @@ pip list
 
 # see location of individual package
 pip show pandas
-
-
 ```
