@@ -23,4 +23,6 @@ pip show pandas
 install packages: 
 ```python 
 pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org pip matplotlib
+
+C:\Users\jklei\AppData\Local\Programs\Python\Python310\Scripts\pip3 install pandasql
 ```
