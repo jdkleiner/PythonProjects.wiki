@@ -9,8 +9,13 @@ python -V
 python --version
 ```
 
-package installs: 
+pip install
 - pip is the recommended package-management system written in Python used to install and manage software package
+```python 
+pip -V
+```
+
+package installs: 
 ```python 
 # see location(s) of installed packages 
 python -m site
