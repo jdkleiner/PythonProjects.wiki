@@ -35,6 +35,7 @@ C:\Users\jklei\AppData\Local\Programs\Python\Python310\Scripts\pip3 install pand
 
 Setting up Remote-SSH for VS Code
 - Create config file in this location: `C:\Users\nrf46657\.ssh\config`
+   - Can see this by F1 -> Remote-SSH: Settings
 - Populate file with the following
 ```
 Host deq1.bse.vt.edu
