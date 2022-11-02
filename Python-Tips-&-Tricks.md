@@ -10,7 +10,7 @@ python --version
 ```
 
 package installs: 
-- recall pip is the recommended package-management system written in Python used to install and manage software package
+- pip is the recommended package-management system written in Python used to install and manage software package
 ```python 
 # see location(s) of installed packages 
 python -m site
