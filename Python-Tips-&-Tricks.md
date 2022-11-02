@@ -31,8 +31,8 @@ pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org pip ma
 C:\Users\jklei\AppData\Local\Programs\Python\Python310\Scripts\pip3 install pandasql
 ```
 
-Getting set up with python on windows 
-1. Installed VS Code Desktop (User Installer 64 bit)
-2. Installed Python extension in VS Code
-3. Installed latest version of python from web browser (3.10.5)
-   - Selected this interpreter in VS Code
+Getting set up with python on windows:
+1. Install VS Code Desktop (User Installer 64 bit)
+2. Install Python extension in VS Code
+3. Install latest version of python from web browser (e.g. 3.10.5)
+   - Select this interpreter in VS Code
