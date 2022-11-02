@@ -6,6 +6,7 @@ ls -ls /usr/bin/python*
 
 # display python version being used
 python -V
+python --version
 ```
 
 package installs: 
