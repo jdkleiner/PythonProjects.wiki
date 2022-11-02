@@ -18,6 +18,9 @@ pip list
 
 # see location of individual package
 pip show pandas
+
+# see where python installs your local packages
+python -m site --user-site
 ```
 
 install packages: 
