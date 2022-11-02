@@ -48,7 +48,7 @@ Host deq2
   User jkleiner
   ProxyCommand ssh jkleiner@deq1.bse.vt.edu -W %h:%p
 ```
-
+- F1 -> Close Remote Connection to close 
 
 
 Getting set up with python on windows:
