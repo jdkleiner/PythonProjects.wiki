@@ -19,3 +19,8 @@ pip list
 # see location of individual package
 pip show pandas
 ```
+
+install packages: 
+```python 
+pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org pip matplotlib
+```
