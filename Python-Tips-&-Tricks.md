@@ -31,6 +31,25 @@ pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org pip ma
 C:\Users\jklei\AppData\Local\Programs\Python\Python310\Scripts\pip3 install pandasql
 ```
 
+***
+
+Setting up Remote-SSH for VS Code
+- Create config file in this location: `C:\Users\nrf46657\.ssh\config`
+- Populate file with the following
+```
+Host deq1.bse.vt.edu
+  HostName deq1.bse.vt.edu
+  Port 311
+  User jkleiner
+
+Host deq2
+  HostName deq2
+  User jkleiner
+  ProxyCommand ssh jkleiner@deq1.bse.vt.edu -W %h:%p
+```
+
+
+
 Getting set up with python on windows:
 1. Install VS Code Desktop (User Installer 64 bit)
 2. Install Python extension in VS Code
