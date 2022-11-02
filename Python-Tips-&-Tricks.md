@@ -11,8 +11,9 @@ python --version
 
 pip install
 - pip is the recommended package-management system written in Python used to install and manage software package
-```python 
+```linux 
 pip -V
+pip --version
 ```
 
 package installs: 
