@@ -16,3 +16,8 @@ Data Types:
 print()
 
 ```
+
+```python
+iterate over key-value pairs using list comprehension to print line by line
+[print(key,':',value) for key, value in state.items()]
+```
