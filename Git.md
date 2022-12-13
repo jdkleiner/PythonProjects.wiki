@@ -12,7 +12,7 @@ git branch -m <oldname> <newname>
 # see all tracking branches
 git branch -vv
 
-#ssh tokens
+# ssh tokens
 
 If jk_branch exists on the remote repository, but not on your local branch, you can simply type:
 git switch jk_branch
