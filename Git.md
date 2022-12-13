@@ -14,7 +14,8 @@ git branch -vv
 
 # ssh tokens
 
-If jk_branch exists on the remote repository, but not on your local branch, you can simply type:
+# pull remote branch to local
+# if jk_branch exists on the remote repository, but not on your local branch, you can simply type:
 git switch jk_branch
 
 # pull requests for forked repos
