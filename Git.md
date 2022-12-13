@@ -9,6 +9,9 @@ git -c http.sslVerify=false push origin master
 # rename a branch while pointed to any branch
 git branch -m <oldname> <newname>
 
+# create a new branch from an existing branch
+git checkout -b <new_branch> <old_branch>
+
 # see all tracking branches
 git branch -vv
 
