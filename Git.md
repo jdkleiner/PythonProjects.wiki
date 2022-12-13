@@ -1,9 +1,5 @@
 
 ```
-forked from respec/HSPsquared
- Upstream -> origin -> clone
- In GitHub -> specify which repo for pull request
-
 git pull origin master
 git checkout -b “dev_branch_name”
 git add -A
@@ -18,8 +14,11 @@ git branch -vv
 
 #ssh tokens
 
-If daves_branch exists on the remote repository, but not on your local branch, you can simply type:
-git switch daves_branch
+If jk_branch exists on the remote repository, but not on your local branch, you can simply type:
+git switch jk_branch
 
-
+# pull requests for forked repos
+forked from respec/HSPsquared
+ Upstream -> origin -> clone
+ In GitHub -> specify which repo for pull request
 ```
