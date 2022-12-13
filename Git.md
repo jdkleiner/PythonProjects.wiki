@@ -1,9 +1,9 @@
 
 ```
 git pull origin master
-git checkout -b “dev_branch_name”
+git checkout -b "dev_branch_name"
 git add -A
-git commit -a -m "Commit Message"
+git commit -a -m "Commit Message""
 git -c http.sslVerify=false push origin master
 
 # rename a branch while pointed to any branch
