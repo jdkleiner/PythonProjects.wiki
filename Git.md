@@ -20,6 +20,9 @@ git branch -vv
 # pull remote branch to local
 # if jk_branch exists on the remote repository, but not on your local branch, you can simply type:
 git switch jk_branch
+# or do the following 
+git fetch --all
+git checkout jk_branch
 
 # pull requests for forked repos
 forked from respec/HSPsquared
