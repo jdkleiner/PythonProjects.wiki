@@ -8,4 +8,7 @@ fg nano HYDR.py
 # change permissions on all files in a directory (Required for HSP2 work):
 jkleiner@deq3:/opt/model/HSPsquared$ sudo chgrp modelers HSP2/* -R
 jkleiner@deq3:/opt/model/HSPsquared$ sudo chmod g+w HSP2/* -R
+
+# change file owner and group information
+chown
 ```
