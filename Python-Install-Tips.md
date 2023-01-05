@@ -4,6 +4,9 @@ python installs:
 # display all python installs on ubuntu
 ls -ls /usr/bin/python*
 
+# display all python installs on windows
+py -0p
+
 # display python version being used
 python -V
 python --version
