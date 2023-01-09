@@ -41,6 +41,7 @@ pip install matplotlib
 pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org pip matplotlib
 
 C:\Users\jklei\AppData\Local\Programs\Python\Python310\Scripts\pip3 install pandasql
+C:\users\nrf46657\appdata\local\programs\python\python310\Scripts\pip3 install virtualenv
 ```
 
 ***
