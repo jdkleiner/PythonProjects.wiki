@@ -71,6 +71,8 @@ Getting set up with python on windows:
    - Select this interpreter in VS Code
 
 
+***
+***
 Set Up Virtual Environments 
 
 1. Open a Windows PowerShell
@@ -79,7 +81,7 @@ Set Up Virtual Environments
    - `PS C:\Users\nrf46657> py -m pip install --user virtualenv`
 3. Confirm install was successful
    - `PS C:\Users\nrf46657> pip show virtualenv`
-   `
+   ```
    Name: virtualenv
    Version: 20.17.1
    Summary: Virtual Python Environment builder
@@ -90,7 +92,7 @@ Set Up Virtual Environments
    Location: c:\users\nrf46657\appdata\roaming\python\python310\site-packages
    Requires: distlib, filelock, platformdirs
    Required-by:
-   `
+   ```
 
 
 ```python 
