@@ -11,4 +11,7 @@ jkleiner@deq3:/opt/model/HSPsquared$ sudo chmod g+w HSP2/* -R
 
 # change file owner and group information
 chown
+
+# Search shell command history
+history | grep "STRING_TO_SEARCH_HERE'
 ```
