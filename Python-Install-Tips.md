@@ -106,11 +106,8 @@ Set Up Virtual Environments
      activators BashActivator,BatchActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator
    ```
 5. Activate the virtual environment (in Command Prompt, permissions issue prevents us from being able to activate virtual environments from windows PowerShell)
-   - `R:\>cd /d C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project`
-   - `C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>virtualenv4\Scripts\activate`
-
-
-```python 
- 
-
-```
+   ```
+   R:\>cd /d C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project
+   C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>virtualenv4\Scripts\activate
+   (virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>
+   ```
