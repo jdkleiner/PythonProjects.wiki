@@ -117,3 +117,12 @@ Set Up Virtual Environments
       1) Close the terminal, or
       2) Use the deactivate command
          - `(virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>deactivate`
+6. check the pre-installed packages on the virtual environment
+```
+(virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project> pip list
+Package    Version
+---------- -------
+pip        22.3.1
+setuptools 65.6.3
+wheel      0.38.4
+```
