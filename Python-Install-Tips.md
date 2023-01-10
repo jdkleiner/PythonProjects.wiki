@@ -118,14 +118,18 @@ Set Up Virtual Environments
       2) Use the deactivate command
          - `(virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>deactivate`
 6. check the pre-installed packages on the virtual environment
-```
-(virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project> pip list
-Package    Version
----------- -------
-pip        22.3.1
-setuptools 65.6.3
-wheel      0.38.4
+   ```
+   (virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project> pip list
+   Package    Version
+   ---------- -------
+   pip        22.3.1
+   setuptools 65.6.3
+   wheel      0.38.4
 
-(virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>pip install --upgrade pip
-Requirement already satisfied: pip in c:\users\nrf46657\desktop\github\virtualenv-test-project\virtualenv4\lib\site-packages (22.3.1)
-```
+   (virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>pip install --upgrade pip
+   Requirement already satisfied: pip in c:\users\nrf46657\desktop\github\virtualenv-test-project\virtualenv4\lib\site-packages (22.3.1)
+   ```
+   - install packages into the environment
+   ```
+   (virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>python -m pip install pandas
+   ```
