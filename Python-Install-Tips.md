@@ -75,7 +75,7 @@ Getting set up with python on windows:
 ***
 Set Up Virtual Environments 
 
-1. Open a Windows PowerShell
+1. Open a **Windows PowerShell**
    - Navigate to your home directory `PS C:\Users\nrf46657>`
 2. Install the python package `virtualenv`
    - `PS C:\Users\nrf46657> py -m pip install --user virtualenv`
@@ -105,7 +105,7 @@ Set Up Virtual Environments
        added seed packages: pip==22.3.1, setuptools==65.6.3, wheel==0.38.4
      activators BashActivator,BatchActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator
    ```
-5. Activate the virtual environment (in Command Prompt, permissions issue prevents us from being able to activate virtual environments from windows PowerShell)
+5. Activate the virtual environment (in **Command Prompt**, permissions issue prevents us from being able to activate virtual environments from windows PowerShell)
    ```
    R:\>cd /d C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project
    C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>virtualenv4\Scripts\activate
