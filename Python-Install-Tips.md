@@ -125,4 +125,7 @@ Package    Version
 pip        22.3.1
 setuptools 65.6.3
 wheel      0.38.4
+
+(virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>pip install --upgrade pip
+Requirement already satisfied: pip in c:\users\nrf46657\desktop\github\virtualenv-test-project\virtualenv4\lib\site-packages (22.3.1)
 ```
