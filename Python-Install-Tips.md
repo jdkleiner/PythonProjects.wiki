@@ -96,8 +96,8 @@ Set Up Virtual Environments
 4. Create a virtual environment 
    - navigate to your project folder 
       - `PS C:\Users\nrf46657> chdir .\Desktop\GitHub\virtualenv-test-project\`
-   - create a virtual environment named "envtest"
-   - `PS C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project> python -m virtualenv envtest`
+   - create a virtual environment named "virtualenv4"
+   - `PS C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project> python -m virtualenv virtualenv4`
    ```
    created virtual environment CPython3.10.5.final.0-64 in 2672ms
      creator CPython3Windows(dest=C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project\virtualenv4, clear=False, no_vcs_ignore=False, global=False)
