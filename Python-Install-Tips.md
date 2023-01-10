@@ -111,3 +111,7 @@ Set Up Virtual Environments
    C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>virtualenv4\Scripts\activate
    (virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>
    ```
+   - You will now be using the virtual environment untill you: 
+      1) Close the terminal, or
+      2) Use the deactivate command
+         - `(virtualenv4) C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>deactivate`
