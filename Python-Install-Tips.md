@@ -93,7 +93,18 @@ Set Up Virtual Environments
    Requires: distlib, filelock, platformdirs
    Required-by:
    ```
-
+4. Create a virtual environment 
+   - navigate to your project folder 
+      - `PS C:\Users\nrf46657> chdir .\Desktop\GitHub\virtualenv-test-project\`
+   - create a virtual environment named "envtest"
+   - `PS C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project> python -m virtualenv envtest`
+   ```
+   created virtual environment CPython3.10.5.final.0-64 in 2672ms
+     creator CPython3Windows(dest=C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project\virtualenv4, clear=False, no_vcs_ignore=False, global=False)
+     seeder FromAppData(download=False, pip=bundle, setuptools=bundle, wheel=bundle, via=copy, app_data_dir=C:\Users\nrf46657\AppData\Local\pypa\virtualenv)
+       added seed packages: pip==22.3.1, setuptools==65.6.3, wheel==0.38.4
+     activators BashActivator,BatchActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator
+   ```
 
 ```python 
  
