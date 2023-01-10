@@ -105,6 +105,8 @@ Set Up Virtual Environments
        added seed packages: pip==22.3.1, setuptools==65.6.3, wheel==0.38.4
      activators BashActivator,BatchActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator
    ```
+   - You can also be explicit in which python install youre using when creating the virtual environment 
+      - `PS C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project> C:\Users\nrf46657\AppData\Local\Programs\Python\Python310\python.exe -m virtualenv venvName`
 5. Activate the virtual environment (in **Command Prompt**, permissions issue prevents us from being able to activate virtual environments from windows PowerShell)
    ```
    R:\>cd /d C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project
