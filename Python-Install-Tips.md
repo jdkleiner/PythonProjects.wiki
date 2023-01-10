@@ -107,7 +107,7 @@ Set Up Virtual Environments
    ```
    - You can also be explicit in which python install youre using when creating the virtual environment 
       - `PS C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project> C:\Users\nrf46657\AppData\Local\Programs\Python\Python310\python.exe -m virtualenv venvName`
-5. Activate the virtual environment (in **Command Prompt**, permissions issue prevents us from being able to activate virtual environments from windows PowerShell)
+5. Activate the virtual environment (in **Command Prompt**, permissions issue prevents us from being able to activate virtual environments from windows PowerShell, otherwise you could use `PS C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project> virtualenv4\Scripts\activate`)
    ```
    R:\>cd /d C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project
    C:\Users\nrf46657\Desktop\GitHub\virtualenv-test-project>virtualenv4\Scripts\activate
