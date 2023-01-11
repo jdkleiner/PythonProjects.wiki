@@ -15,3 +15,11 @@ chown
 # Search shell command history
 history | grep "STRING_TO_SEARCH_HERE'
 ```
+
+Fixing git permissions on deq1:
+```
+Also, here is the command to make sure that we both can do stuff in there once you are back in sudo: 
+sudo chgrp modelers .git
+sudo chgrp modelers .git/* -R
+sudo chmod g+w .git/* -R
+```
