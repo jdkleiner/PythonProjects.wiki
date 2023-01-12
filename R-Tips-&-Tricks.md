@@ -15,5 +15,14 @@ Ctrl+Shift+A   -Reformat Selection
 ```
 
 ```r
-install.packages('rhdf5')
+install.packages('pkgname')
 ```
+
+# install package "rhdf5"
+```r
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install(version = "3.16")
+
+BiocManager::install(c("rhdf5"))
+```r
