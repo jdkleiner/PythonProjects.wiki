@@ -3,6 +3,8 @@ Keyboard Shortcuts: https://support.posit.co/hc/en-us/articles/200711853-Keyboar
 ```r
 Ctrl+Shift+A   -Reformat Selection
 
+```
 
-
+```r
+install.packages('rhdf5')
 ```
