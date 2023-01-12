@@ -18,7 +18,7 @@ Ctrl+Shift+A   -Reformat Selection
 install.packages('pkgname')
 ```
 
-# install package "rhdf5"
+install package "rhdf5"
 ```r
 if (!require("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
