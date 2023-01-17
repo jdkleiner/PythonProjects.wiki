@@ -1,3 +1,4 @@
+#### commands
 ```
 # see jobs running 
 jobs
@@ -38,7 +39,7 @@ cat /etc/crontab
 
 
 
-Fixing git permissions on deq1:
+#### Fixing git permissions on deq1:
 ```
 Also, here is the command to make sure that we both can do stuff in there once you are back in sudo: 
 sudo chgrp modelers .git
