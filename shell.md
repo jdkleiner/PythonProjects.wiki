@@ -16,7 +16,7 @@ chown
 history | grep "STRING_TO_SEARCH_HERE'
 ```
 
-cron:
+#### cron:
 ```
 # cron: https://www.cyberciti.biz/faq/how-do-i-add-jobs-to-cron-under-linux-or-unix-oses/#:~:text=Cron%20allows%20Linux%20and%20Unix,%2Ftmp%2F%20directories%20and%20more.
 # the cron service (daemon) runs in the background and constantly checks the /etc/crontab file, and /etc/cron.*/ directories
@@ -33,7 +33,7 @@ nohup ./deq-drought
 
 
 cat /etc/crontab
-It runs all scripts in /etc/cron.daily/ once a day
+# It runs all scripts in /etc/cron.daily/ once a day
 ```
 
 
