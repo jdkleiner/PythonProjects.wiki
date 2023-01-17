@@ -16,6 +16,28 @@ chown
 history | grep "STRING_TO_SEARCH_HERE'
 ```
 
+cron
+```
+# cron: https://www.cyberciti.biz/faq/how-do-i-add-jobs-to-cron-under-linux-or-unix-oses/#:~:text=Cron%20allows%20Linux%20and%20Unix,%2Ftmp%2F%20directories%20and%20more.
+# the cron service (daemon) runs in the background and constantly checks the /etc/crontab file, and /etc/cron.*/ directories
+
+ssh -p '311' 'jkleiner@deq1.bse.vt.edu'
+sudo su -
+cd /etc/cron.daily
+cat deq-drought
+# contains the shebang: #!/bin/sh
+
+# run the cron script:
+#./deq-drought
+nohup ./deq-drought
+
+
+cat /etc/crontab
+It runs all scripts in /etc/cron.daily/ once a day
+```
+
+
+
 Fixing git permissions on deq1:
 ```
 Also, here is the command to make sure that we both can do stuff in there once you are back in sudo: 
