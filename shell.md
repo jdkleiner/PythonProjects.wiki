@@ -32,6 +32,8 @@ cat deq-drought
 #./deq-drought
 nohup ./deq-drought
 
+# see contents of the nohup file:
+tail -f nohup.out
 
 cat /etc/crontab
 # It runs all scripts in /etc/cron.daily/ once a day
