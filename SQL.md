@@ -1,5 +1,7 @@
 Useful commands:
 ```
+-- this is a comment
+
 SELECT current_database();
 SELECT pg_size_pretty(pg_database_size('drupal.dh03'));
 SELECT pg_size_pretty(pg_total_relation_size('dh_feature'));
