@@ -1,5 +1,5 @@
 Useful commands:
-```
+```sql
 -- this is a comment
 
 SELECT current_database();
