@@ -12,7 +12,7 @@ WHERE table_type='BASE TABLE'
 AND table_schema='public';
 ```
 
-```
+```sql
 # COMPUTE 7-day ROLLING AVG USING SQL
 gage <-sqldf(paste('SELECT *, AVG(Flow)
                                 OVER (ORDER BY Date ASC
