@@ -12,6 +12,7 @@ WHERE table_type='BASE TABLE'
 AND table_schema='public';
 ```
 
+Window Functions
 ```r
 # compute 7-day rolling average
 gage <-sqldf(paste('SELECT *, AVG(Flow)
