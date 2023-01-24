@@ -13,6 +13,16 @@ AND table_schema='public';
 ```
 
 ```
+# COMPUTE 7-day ROLLING AVG USING SQL
+gage <-sqldf(paste('SELECT *, AVG(Flow)
+                                OVER (ORDER BY Date ASC
+                                  ROWS BETWEEN 6 PRECEDING AND CURRENT ROW) AS sql_rolling_avg
+                    FROM gage',sep="")) 
+
+```
+
+
+```
 # format table using CTE temporary table
 sw_status_df_all = sqldf("""WITH cte AS(
                                 SELECT  CASE
