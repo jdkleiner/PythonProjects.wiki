@@ -13,7 +13,7 @@ AND table_schema='public';
 ```
 
 ```r
-# COMPUTE 7-day ROLLING AVG USING SQL
+# compute 7-day rolling average
 gage <-sqldf(paste('SELECT *, AVG(Flow)
                                 OVER (ORDER BY Date ASC
                                   ROWS BETWEEN 6 PRECEDING AND CURRENT ROW) AS sql_rolling_avg
