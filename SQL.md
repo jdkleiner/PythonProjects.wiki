@@ -15,9 +15,9 @@ AND table_schema='public';
 Window Functions:
 ```r
 # compute 7-day rolling average
-gage <-sqldf(paste('SELECT *, AVG(Flow)
-                                OVER (ORDER BY Date ASC
-                                  ROWS BETWEEN 6 PRECEDING AND CURRENT ROW) AS sql_rolling_avg
+gage <-sqldf(paste('SELECT *, AVG(Flow) OVER 
+                                (ORDER BY Date ASC ROWS BETWEEN 6 PRECEDING AND CURRENT ROW)
+                                AS sql_rolling_avg
                     FROM gage',sep="")) 
 
 ```
