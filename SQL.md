@@ -46,7 +46,9 @@ sw_status_df_all = sqldf("""WITH cte AS(
 
 ```
 
-Complex Examples: 
+Complex Examples:
+- Some PostgreSQL functions 
+   - `TO_TIMESTAMP(timestamp, format)`
 ```sql
 -- https://github.com/HARPgroup/vahydro/blob/master/sql/ann_ne_monthly.sql
 select * from (
