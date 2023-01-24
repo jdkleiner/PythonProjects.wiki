@@ -1,5 +1,6 @@
 From shell: 
 ```
+psql -h [myhost] [mydb] -U myuser
 psql -h dbase1 drupal.dh03 (quit to quit)
 ```
 
