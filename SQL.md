@@ -12,7 +12,7 @@ WHERE table_type='BASE TABLE'
 AND table_schema='public';
 ```
 
-Window Functions
+Window Functions:
 ```r
 # compute 7-day rolling average
 gage <-sqldf(paste('SELECT *, AVG(Flow)
@@ -22,6 +22,7 @@ gage <-sqldf(paste('SELECT *, AVG(Flow)
 
 ```
 
+CTE:
 ```r
 # format table using CTE temporary table
 sw_status_df_all = sqldf("""WITH cte AS(
