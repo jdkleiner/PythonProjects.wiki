@@ -21,8 +21,7 @@ gage <-sqldf(paste('SELECT *, AVG(Flow)
 
 ```
 
-
-```
+```r
 # format table using CTE temporary table
 sw_status_df_all = sqldf("""WITH cte AS(
                                 SELECT  CASE
