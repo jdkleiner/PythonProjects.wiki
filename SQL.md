@@ -1,6 +1,7 @@
 From shell: 
 ```
-psql -h [myhost] -d [mydb] -U myuser
+# log in using the server name, database name, and username
+psql -h [myhost] -d [mydb] -U [myuser]
 psql -h dbase1 drupal.dh03 (quit to quit)
 ```
 
