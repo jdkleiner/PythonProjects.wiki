@@ -1,5 +1,5 @@
 From shell: 
-```shell
+```
 psql -h dbase1 drupal.dh03 (quit to quit)
 ```
 
