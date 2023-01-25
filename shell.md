@@ -1,3 +1,11 @@
+#### Executing Scripts
+- Shebang: `#!interpreter [optional-arg]`
+- A shebang is only used when a script has the execute permission (e.g. chmod u+x script.sh).
+- When a shell executes a script it will use the interpreter specified in the shebang
+```
+#!/bin/csh
+```
+
 #### commands:
 ```
 # see jobs running 
