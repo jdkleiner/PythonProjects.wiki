@@ -6,6 +6,10 @@ R.Version()
 
 ```
 
+```r
+.libPaths()
+```r
+
 
 Keyboard Shortcuts: https://support.posit.co/hc/en-us/articles/200711853-Keyboard-Shortcuts-in-the-RStudio-IDE
 
