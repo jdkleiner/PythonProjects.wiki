@@ -27,6 +27,16 @@ from dh_properties
 where false;
 ```
 
+Some example queries: 
+```sql 
+SELECT *
+FROM dh_properties 
+WHERE propname = 'hsp2_2022'
+ORDER BY modified DESC
+LIMIT 5;
+```
+
+
 Window Functions:
 ```r
 # compute 7-day rolling average
