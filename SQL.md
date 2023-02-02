@@ -5,7 +5,7 @@ From shell (Postgres):
 psql -h dbase1 drupal.dh03
 
 psql --help
-quit # to quit
+\q or quit # to quit
 ```
 
 Useful commands:
