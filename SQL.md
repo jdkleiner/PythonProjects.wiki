@@ -34,6 +34,14 @@ FROM dh_properties
 WHERE propname = 'hsp2_2022'
 ORDER BY modified DESC
 LIMIT 5;
+
+SELECT *
+FROM dh_properties as model
+LEFT OUTER JOIN dh_properties as scenario 
+  ON (model.pid = scenario.featureid)
+WHERE model.propcode = 'cbp-6.0' AND scenario.propname = 'hsp2_2022'  
+ORDER BY model.modified DESC
+LIMIT 5;
 ```
 
 
