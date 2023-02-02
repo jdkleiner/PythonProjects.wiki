@@ -20,6 +20,11 @@ SELECT table_name
 FROM information_schema.tables
 WHERE table_type='BASE TABLE'
 AND table_schema='public';
+
+-- List all columns for a specified table
+select *
+from dh_properties
+where false;
 ```
 
 Window Functions:
