@@ -60,6 +60,13 @@ ORDER BY model.modified DESC
 LIMIT 10;
 ```
 
+```
+qa_data <- sqldf(
+"SELECT pid, hydrocode, Qout_hsp2
+ FROM wshed_data
+ WHERE hydrocode LIKE '%PM%'
+")
+```
 
 Window Functions:
 ```r
