@@ -42,6 +42,22 @@ LEFT OUTER JOIN dh_properties as scenario
 WHERE model.propcode = 'cbp-6.0' AND scenario.propname = 'hsp2_2022'  
 ORDER BY model.modified DESC
 LIMIT 5;
+
+SELECT model.pid AS "model.pid", 
+	   model.propname AS "model.propname", 
+	   model.propcode AS "model.propcode", 
+	   scenario.pid AS "scenario.pid", 
+	   scenario.propname AS "scenario.propname", 
+	   scenario.propcode AS "scenario.propcode",
+	   Qout.propvalue AS "Qout"
+FROM dh_properties as model
+LEFT OUTER JOIN dh_properties as scenario 
+  ON (model.pid = scenario.featureid)
+LEFT OUTER JOIN dh_properties as Qout 
+  ON (scenario.pid = Qout.featureid)  
+WHERE model.propcode = 'cbp-6.0' AND scenario.propname = 'hsp2_2022' AND Qout.propname = 'Qout'
+ORDER BY model.modified DESC
+LIMIT 10;
 ```
 
 
