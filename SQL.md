@@ -43,7 +43,8 @@ WHERE model.propcode = 'cbp-6.0' AND scenario.propname = 'hsp2_2022'
 ORDER BY model.modified DESC
 LIMIT 5;
 
-SELECT model.pid AS "model.pid", 
+SELECT rseg.hydrocode AS "rseg.hydrocode",
+	   model.pid AS "model.pid", 
 	   model.propname AS "model.propname", 
 	   model.propcode AS "model.propcode", 
 	   scenario.pid AS "scenario.pid", 
@@ -54,7 +55,9 @@ FROM dh_properties as model
 LEFT OUTER JOIN dh_properties as scenario 
   ON (model.pid = scenario.featureid)
 LEFT OUTER JOIN dh_properties as Qout 
-  ON (scenario.pid = Qout.featureid)  
+  ON (scenario.pid = Qout.featureid)
+LEFT OUTER JOIN dh_feature as rseg 
+  ON (model.featureid = rseg.hydroid)   
 WHERE model.propcode = 'cbp-6.0' AND scenario.propname = 'hsp2_2022' AND Qout.propname = 'Qout'
 ORDER BY model.modified DESC
 LIMIT 10;
