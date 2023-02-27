@@ -67,29 +67,25 @@ pwd # "print working directory"
 ls # short for "listing"
 ls /home/repl # shows you what's in your starting directory (usually called your home directory)
 ls /home/repl/seasonal
-A relative path, on the other hand, specifies a location starting from where you are
-The shell decides if a path is absolute or relative by looking at its first character: If it begins with /, it is absolute. If it does not begin with /, it is relative.
-cd (which stands for "change directory").
-The parent of a directory is the directory above it
-then cd .. moves you up a directory 
-~ (the tilde character), which means "your home directory"
-cp, which is short for "copy"
-If the last parameter to cp is an existing directory, then a command like:
-cp seasonal/autumn.csv seasonal/winter.csv backup
-copies all of the files into that directory.
-mv moves it from one directory to another,
-mv autumn.csv winter.csv ..
-This moves the files up one level
-mv can also be used to rename files. If you run:
-mv course.txt old-course.txt
-mv works on directories as well
-rm, which stands for "remove"
+# If it begins with /, it is absolute. If it does not begin with /, it is a relative path
+cd # for "change directory"
+cd .. # moves you up a directory 
+~ # means "your home directory"
+cp # short for "copy"
+cp seasonal/autumn.csv seasonal/winter.csv backup # copies all of the files into that directory.
+mv # moves it from one directory to another
+mv autumn.csv winter.csv .. # This moves the files up one level
+mv course.txt old-course.txt # mv can also be used to rename files
+# mv works on directories as well
+rm # for "remove"
 rm thesis.txt backup/thesis-2017-08.txt
-Removes those 2 files
-Must use rmdir for removing directories (directories must be empty first)
-mkdir directory_name to create a new (empty) directory
-You will often create intermediate files when analyzing data. Rather than storing them in your home directory, you can put them in /tmp, which is where people and programs often keep files they only need briefly. (Note that /tmp is immediately below the root directory /, not below your home directory.) 
-cat, which just prints the contents of files onto the screen. (Its name is short for "concatenate", meaning "to link things together", since it will print all the files whose names you give it, one after the other.)
+rmdir # for removing directories (directories must be empty first)
+mkdir directory_name # to create a new (empty) directory
+/tmp # is where people and programs often keep files they only need briefly. (Note that /tmp is immediately below the root directory /, not below your home directory.) 
+cat # just prints the contents of files onto the screen. (Its name is short for "concatenate", meaning "to link things together", since it will print all the files whose names you give it, one after the other.)
+
+got this far
+
 When you less a file, one page is displayed at a time; you can press spacebar to page down or type q to quit
 If you give less the names of several files, you can type :n (colon and a lower-case 'n') to move to the next file, :p to go back to the previous one, or :q to quit.
 head. As its name suggests, it prints the first few lines of a file (where "a few" means 10)
