@@ -25,6 +25,13 @@ Ctrl+Shift+A  # Reformat Selection
 install.packages('pkgname')
 ```
 
+On Ubuntu
+```r
+R # to enter the R environment
+q() # to quit
+```
+
+
 install package "rhdf5"
 ```r
 if (!require("BiocManager", quietly = TRUE))
