@@ -29,6 +29,7 @@ On Ubuntu
 ```r
 R # to enter the R environment
 q() # to quit
+cd /var/www/R
 ```
 
 
