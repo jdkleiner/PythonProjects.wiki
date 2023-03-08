@@ -46,6 +46,10 @@ tail -f nohup.out
 
 cat /etc/crontab
 # It runs all scripts in /etc/cron.daily/ once a day
+
+ps -ef |grep nohup 
+ps -ef
+ps x
 ```
 
 
