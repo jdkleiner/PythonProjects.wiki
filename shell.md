@@ -24,6 +24,10 @@ chown
 
 # Search shell command history
 history | grep "STRING_TO_SEARCH_HERE'
+
+ps -ef |grep nohup 
+ps -ef
+ps x
 ```
 
 #### cron:
@@ -46,10 +50,6 @@ tail -f nohup.out
 
 cat /etc/crontab
 # It runs all scripts in /etc/cron.daily/ once a day
-
-ps -ef |grep nohup 
-ps -ef
-ps x
 ```
 
 
