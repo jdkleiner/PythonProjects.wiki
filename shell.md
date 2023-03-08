@@ -28,6 +28,8 @@ history | grep "STRING_TO_SEARCH_HERE'
 ps -ef |grep nohup 
 ps -ef
 ps x
+
+Ctrl + C # is used to send a SIGINT signal, which cancels or terminates the currently-running program
 ```
 
 #### cron:
