@@ -30,6 +30,13 @@ ps -ef
 ps x
 
 Ctrl + C # is used to send a SIGINT signal, which cancels or terminates the currently-running program
+
+# run the river simulation
+nohup run/mm/mm_run_basin $rscenario $rseg &
+less +F nohup.out
+# Ctrl + C to navigate around the log file
+# F to view the log in real time again
+# q to exit
 ```
 
 #### cron:
