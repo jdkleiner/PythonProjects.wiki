@@ -150,3 +150,40 @@ where (
 )
 ;
 ```
+
+Identifying watershed models that need to be run 
+```sql 
+WITH model AS (
+	SELECT *
+	FROM dh_feature AS watershed
+	LEFT OUTER JOIN dh_properties AS model
+	  ON (watershed.hydroid = model.featureid)
+	WHERE watershed.bundle = 'watershed' AND
+		  watershed.ftype = 'cbp60'
+	),
+	scenario AS (
+	SELECT *
+	FROM dh_properties as scenario
+	WHERE scenario.propname = 'hsp2_2022'
+	),
+	metric AS (
+	SELECT *
+	FROM dh_properties as metric
+	WHERE metric.propname = 'Qout'
+	)
+	
+SELECT model.hydrocode, 
+       model.ftype,
+	   model.pid,
+       model.propname, 
+	   scenario.propname,
+	   metric.propname,
+       metric.propvalue
+FROM model
+	LEFT OUTER JOIN scenario
+	  ON (model.pid = scenario.featureid)
+	LEFT OUTER JOIN metric
+	  ON (scenario.pid = metric.featureid)
+	WHERE hydrocode LIKE 'P%' AND hydrocode NOT LIKE '%_0000'
+;
+```
