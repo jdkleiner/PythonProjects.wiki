@@ -1,2 +1,5 @@
 - Open current command line directory in VS Code Explorer 
    - `code -r .`
+- Save files in the EXPLORER pane as root (get around user/sudo issues)
+   - Use the extension: "Save as Root in Remote - SSH"
+   - With the file open in the VS Code editor: F1 -> "Save as Root" -> enter sudo password
