@@ -27,6 +27,13 @@ from dh_properties
 where false;
 ```
 
+```sql
+-- list table constraints 
+SELECT constraint_name, table_name, column_name, ordinal_position
+FROM information_schema.key_column_usage
+WHERE table_name = 'organizations';
+```
+
 Some example queries: 
 ```sql 
 SELECT *
