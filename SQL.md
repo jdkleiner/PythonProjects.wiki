@@ -25,6 +25,10 @@ AND table_schema='public';
 select *
 from dh_properties
 where false;
+
+-- describe tables schema/details
+drupal.dh03=> \d dh_feature
+drupal.dh03=> \d+ dh_feature
 ```
 
 ```sql
