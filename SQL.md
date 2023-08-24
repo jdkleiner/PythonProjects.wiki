@@ -31,7 +31,7 @@ where false;
 -- list table constraints 
 SELECT constraint_name, table_name, column_name, ordinal_position
 FROM information_schema.key_column_usage
-WHERE table_name = 'organizations';
+WHERE table_name = 'dh_feature';
 ```
 
 Some example queries: 
