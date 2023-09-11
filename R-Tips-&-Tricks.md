@@ -40,7 +40,7 @@ if (!require("BiocManager", quietly = TRUE))
 BiocManager::install(version = "3.16")
 
 BiocManager::install(c("rhdf5"))
-```r
+```
 
 R Markdown 
 - https://rmarkdown.rstudio.com/articles_docx.html
