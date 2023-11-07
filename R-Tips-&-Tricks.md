@@ -45,3 +45,6 @@ BiocManager::install(c("rhdf5"))
 
 R Markdown 
 - https://rmarkdown.rstudio.com/articles_docx.html
+
+Mac
+- Updated Keyboard Shortcut for "Run Current Line or Selection" from Cmd+Enter to Cmd+R
