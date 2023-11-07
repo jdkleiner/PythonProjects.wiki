@@ -2,7 +2,7 @@
 
 - Cloning a repo 
    - Note:
-      - Username is `jdkleiner`
+      - Username is my `GitHub username`
       - Password is my `Personal access token` (See VW_token in LastPass)
          - https://github.com/settings/tokens
 ```
