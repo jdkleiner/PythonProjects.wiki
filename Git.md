@@ -15,6 +15,7 @@ Receiving objects: 100% (133/133), 18.80 KiB | 1.57 MiB/s, done.
 Resolving deltas: 100% (52/52), done.
 ```
 
+## Windows/Linux: 
 
 ```
 git pull origin master
