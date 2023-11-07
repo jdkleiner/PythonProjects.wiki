@@ -1,3 +1,20 @@
+## Mac: 
+
+- Cloning a repo 
+   - Note: Username is `jdkleiner` and Password is my Personal access token (See VW_token in LastPass)
+```
+jkleiner@MBP-00474 GitHub % git clone https://github.com/venturewell/DS_github_show_tell.git
+Cloning into 'DS_github_show_tell'...
+Username for 'https://github.com': jdkleiner
+Password for 'https://jdkleiner@github.com': 
+remote: Enumerating objects: 133, done.
+remote: Counting objects: 100% (53/53), done.
+remote: Compressing objects: 100% (24/24), done.
+remote: Total 133 (delta 28), reused 50 (delta 26), pack-reused 80
+Receiving objects: 100% (133/133), 18.80 KiB | 1.57 MiB/s, done.
+Resolving deltas: 100% (52/52), done.
+```
+
 
 ```
 git pull origin master
