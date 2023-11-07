@@ -1,7 +1,10 @@
 ## Mac: 
 
 - Cloning a repo 
-   - Note: Username is `jdkleiner` and Password is my Personal access token (See VW_token in LastPass)
+   - Note:
+      - Username is `jdkleiner`
+      - Password is my `Personal access token` (See VW_token in LastPass)
+         - https://github.com/settings/tokens
 ```
 jkleiner@MBP-00474 GitHub % git clone https://github.com/venturewell/DS_github_show_tell.git
 Cloning into 'DS_github_show_tell'...
