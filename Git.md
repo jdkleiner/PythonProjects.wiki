@@ -1,4 +1,4 @@
-### Mac: 
+## Mac: 
 
 - Cloning a repo 
    - Note: Username is `jdkleiner` and Password is my Personal access token (See VW_token in LastPass)
