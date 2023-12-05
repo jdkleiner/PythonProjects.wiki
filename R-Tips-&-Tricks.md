@@ -48,3 +48,6 @@ R Markdown
 
 Mac
 - Updated Keyboard Shortcut for "Run Current Line or Selection" from Cmd+Enter to Cmd+R
+- For running Rmd: 
+   - Tried installing TinyTeX in R: tinytex::install_tinytex()
+- still need admin auth for this method
