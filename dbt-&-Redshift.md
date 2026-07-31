@@ -20,6 +20,9 @@ https://www.getdbt.com/blog/what-exactly-is-dbt
    2. **Git** – for version-controlling your dbt project (not strictly required to run dbt, but standard practice).
    3. **A code editor** – VS Code is the most common choice, often paired with the community dbt Power User extension for syntax highlighting, model previews, lineage, etc.
    4. **Network access/VPC connectivity** – not "software," but make sure your machine (or a bastion/VPN) can reach the Redshift Serverless endpoint — security groups and workgroup network settings need to allow the connection.
+* Configuration (not installs, but required)
+   1. A profiles.yml file (usually in ~/.dbt/) with a Redshift target block specifying host, port (5439 default), database, user/password or IAM auth method, and schema.
+   2. IAM permissions if using IAM-based auth (e.g., GetClusterCredentials-style permissions apply to provisioned clusters; for Serverless you'd typically use redshift-serverless:GetCredentials or standard database credentials).
 
 
 
