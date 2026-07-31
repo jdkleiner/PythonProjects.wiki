@@ -12,3 +12,5 @@ Core requirements
 2. **pip** (comes with Python) – for installing packages.
 3. **A virtual environment tool** – venv (built into Python), virtualenv, or conda. Strongly recommended so dbt's dependencies don't conflict with other Python projects.
 4. **dbt-core** – the core dbt framework:
+   `pip install dbt-core`
+5. test
