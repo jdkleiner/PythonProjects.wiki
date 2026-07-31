@@ -14,3 +14,4 @@ Core requirements
 4. **dbt-core** – the core dbt framework:
    `pip install dbt-core`
 5. **dbt-redshift adapter** – the Redshift-specific adapter (installing this also pulls in `dbt-core` and the underlying Redshift connector, typically `redshift_connector`):
+   `pip install dbt-redshift`
