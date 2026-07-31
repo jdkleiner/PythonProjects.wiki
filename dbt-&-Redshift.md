@@ -16,10 +16,10 @@ https://www.getdbt.com/blog/what-exactly-is-dbt
    5. **dbt-redshift adapter** – the Redshift-specific adapter (installing this also pulls in _dbt-core_ and the underlying Redshift connector, typically _redshift_connector_):
    `pip install dbt-redshift`
 * Supporting/optional but commonly needed
-   6. **AWS CLI** – useful for configuring credentials, testing connectivity, and especially if you're authenticating to Redshift Serverless via IAM roles/temporary credentials rather than a static username/password.
-   7. **Git** – for version-controlling your dbt project (not strictly required to run dbt, but standard practice).
-   8. **A code editor** – VS Code is the most common choice, often paired with the community dbt Power User extension for syntax highlighting, model previews, lineage, etc.
-   9. **Network access/VPC connectivity** – not "software," but make sure your machine (or a bastion/VPN) can reach the Redshift Serverless endpoint — security groups and workgroup network settings need to allow the connection.
+   1. **AWS CLI** – useful for configuring credentials, testing connectivity, and especially if you're authenticating to Redshift Serverless via IAM roles/temporary credentials rather than a static username/password.
+   2. **Git** – for version-controlling your dbt project (not strictly required to run dbt, but standard practice).
+   3. **A code editor** – VS Code is the most common choice, often paired with the community dbt Power User extension for syntax highlighting, model previews, lineage, etc.
+   4. **Network access/VPC connectivity** – not "software," but make sure your machine (or a bastion/VPN) can reach the Redshift Serverless endpoint — security groups and workgroup network settings need to allow the connection.
 
 
 
